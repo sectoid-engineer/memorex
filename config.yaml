@@ -1,0 +1,6 @@
+window_bg: "0xF0F0F0"
+searchbox_bg: "0xFFFFFF"
+listbox_bg: "0xFFFFFF"
+text_color: "0x000000"
+highlight_fg: "0xFFFF00"
+highlight_bg: "0x0000FF"

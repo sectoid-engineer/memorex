@@ -1,0 +1,12 @@
+- category: git
+  commands:
+    - command: git status
+      description: Show the working tree status
+    - command: git log --oneline
+      description: Show commit logs in a compact format
+- category: docker
+  commands:
+    - command: docker ps
+      description: List containers
+    - command: docker-compose up -d
+      description: Create and start containers in the background
